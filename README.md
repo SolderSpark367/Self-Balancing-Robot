@@ -26,7 +26,8 @@ In conclusion I wanted beginners to learn how tilt, motors, microcontrollers, an
 ![IMG_4450_72906b576444640d.jpeg](https://cdn.hackclub.com/01a19354-bc25-76a4-8a1c-2e32b04643a4/IMG_4450_72906b576444640d.jpeg)
 
 BOM (this is just an image check out the bom.csv for the full bom with links that you can go to)
-<img width="892" height="911" alt="image" src="https://github.com/user-attachments/assets/9999bfb4-e6f4-4bd3-af85-ed03bc4ff0e4" />
+<img width="701" height="1032" alt="image" src="https://github.com/user-attachments/assets/599fcf47-50fb-492c-a426-1ac2ea044cfe" />
+
 
 
 
